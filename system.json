@@ -1,0 +1,45 @@
+{
+  "id": "vinculosdodesespero",
+  "title": "Vínculos do Desespero",
+  "description": "Uma adaptação NÃO-OFICIAL do sistema Ordem Paranormal criado por Cellbit. Essa é uma versão com varias modificações e homebrews.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": 12,
+    "verified": 12
+  },
+  "authors": [{
+    "name": "MadMax-Fagulhas",
+    "url": "bleh",
+    "email": "bleh 2",
+    "discord": "nede0306"
+  }],
+  "esmodules": ["vinculosdodesespero.mjs"],
+  "styles": ["styles/system-styles.css"],
+  "packs": [],
+  "languages": [{
+    "lang": "pt-BR",
+    "name": "Português (Brasil)",
+    "path": "lang/pt-BR.json"
+  }],
+  "documentTypes": {
+    "Actor": {
+      "agent": { "htmlFields": [] },
+      "threat": { "htmlFields": [] }
+    },
+    "Item": {
+      "weapon": {},
+      "abilities": {},
+      "equipments": {},
+      "rituals": {}
+
+    }
+  },
+  "socket": true,
+  "initiative": "1d20",
+  "grid": {
+    "distance": 1.5,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "resources.health",
+  "secondaryTokenAttribute": "resources.sanity"
+}
