@@ -13,8 +13,8 @@
     "email": "bleh 2",
     "discord": "nede0306"
   }],
-  "esmodules": ["vinculosdodesespero.mjs"],
-  "styles": ["styles/system-styles.css"],
+  "esmodules": ["module/vinculosdodesespero.mjs"],
+  "styles": [],
   "packs": [],
   "languages": [{
     "lang": "pt-BR",
@@ -24,22 +24,27 @@
   "documentTypes": {
     "Actor": {
       "agent": { "htmlFields": [] },
-      "threat": { "htmlFields": [] }
+      "paranormalThreat": { "htmlFields": []},
+      "realityThreat": { "htmlFields": []}
     },
     "Item": {
       "weapon": {},
-      "abilities": {},
-      "equipments": {},
-      "rituals": {}
+      "ability": {},
+      "equipment": {},
+      "protection": {},
+      "ritual": {}
 
     }
   },
   "socket": true,
-  "initiative": "1d20",
-  "grid": {
-    "distance": 1.5,
-    "units": "m"
-  },
-  "primaryTokenAttribute": "resources.health",
-  "secondaryTokenAttribute": "resources.sanity"
+  "system": {
+    "initiative": "@attributes.agilityd20kh1 + @skills.initiative.bonus",
+    "grid": {
+      "distance": 1.5,
+      "units": "m"
+    },
+    "primaryTokenAttribute": "resources.healthpoints",
+    "secondaryTokenAttribute": "resources.sanity"
+  }
+
 }
